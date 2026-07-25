@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURELIA | Grand Resort & Private Sanctuary</title>
+  <meta name="description" content="Experience unparalleled 5-star luxury at Aurelia Grand Resort & Sanctuary. Featuring cliffside private villas, Michelin 3-star dining, and subterranean thermal spas.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👑</text></svg>">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER NAVIGATION
+       ========================================================================== -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" id="nav-brand-logo">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+        </svg>
+        <div>
+          <span class="brand-text">AURELIA</span>
+          <span class="brand-sub">GRAND SANCTUARY</span>
+        </div>
+      </a>
+
+      <!-- Pure CSS Mobile Navigation Toggle -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+      <label for="nav-toggle" class="nav-toggle-label" id="nav-hamburger-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link" id="nav-link-home">Home</a></li>
+        <li><a href="#sanctuary" class="nav-link" id="nav-link-sanctuary">Sanctuary</a></li>
+        <li><a href="#rooms" class="nav-link" id="nav-link-rooms">Suites</a></li>
+        <li><a href="#restaurant" class="nav-link" id="nav-link-restaurant">Dining</a></li>
+        <li><a href="#spa" class="nav-link" id="nav-link-spa">Wellness</a></li>
+        <li><a href="#gallery" class="nav-link" id="nav-link-gallery">Gallery</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-link-contact">Contact</a></li>
+        <li><a href="#booking" class="btn-gold" id="nav-btn-reserve">Reserve Stay</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       FULLSCREEN HERO SECTION (100vh)
+       ========================================================================== -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-badge">Amalfi Coast • Private Peninsula</span>
+      <h1 class="hero-title">Where Time Stands Still & <span>Luxury</span> Becomes Immortal</h1>
+      <p class="hero-subtitle">Immerse yourself in cliffside private villas, Michelin 3-star culinary artistry, and restorative thermal sanctuaries crafted for the discerning few.</p>
+      <div style="display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap;">
+        <a href="#booking" class="btn-gold" id="hero-btn-explore">Explore Experience</a>
+        <a href="#rooms" class="btn-outline" id="hero-btn-suites">View Suites</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Reservation Strip -->
+  <div class="hero-booking-bar">
+    <form class="booking-strip" action="#booking">
+      <div class="booking-field">
+        <label for="hero-checkin">Check In</label>
+        <input type="date" id="hero-checkin" required value="2026-08-15">
+      </div>
+      <div class="booking-field">
+        <label for="hero-checkout">Check Out</label>
+        <input type="date" id="hero-checkout" required value="2026-08-20">
+      </div>
+      <div class="booking-field">
+        <label for="hero-guests">Guests</label>
+        <select id="hero-guests">
+          <option value="1">1 Guest</option>
+          <option value="2" selected>2 Guests</option>
+          <option value="3">3 Guests</option>
+          <option value="4">4+ Guests (Private Wing)</option>
+        </select>
+      </div>
+      <div class="booking-field">
+        <label for="hero-suite">Suite Category</label>
+        <select id="hero-suite">
+          <option value="presidential">Royal Imperial Penthouse ($1,850/n)</option>
+          <option value="royal">Celestial Ocean Villa ($1,200/n)</option>
+          <option value="deluxe">Grand Deluxe Horizon Suite ($650/n)</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-gold" id="hero-bar-submit">Check Availability</button>
+    </form>
+  </div>
+
+  <!-- ==========================================================================
+       SANCTUARY OVERVIEW (ABOUT)
+       ========================================================================== -->
+  <section id="sanctuary" class="section-padding">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrapper">
+          <img src="images/hero.png" alt="Aurelia Hotel Architecture at Sunset" loading="lazy">
+          <div class="about-badge">
+            <div class="number">100%</div>
+            <div class="label">Private Peninsula</div>
+          </div>
+        </div>
+        <div>
+          <span class="section-subtitle">Sanctuary Architecture</span>
+          <h2 class="section-title">A Living Masterpiece of Serenity & Solitude</h2>
+          <p class="section-description" style="text-align: left; margin: 0 0 1.5rem 0;">
+            Suspended gracefully over the azure waters of the Amalfi cliffs, Aurelia Grand Sanctuary represents the apex of modern architectural poetry. Designed to harmonize with raw coastal basalt and Mediterranean sunlight, every corridor offers an invitation to unhurried relaxation.
+          </p>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 2rem; line-height: 1.8;">
+            From bespoke 24/7 dedicated butler service to helicopter island tours and private yacht charters, our sanctuary is engineered to fulfill every subtle desire without words.
+          </p>
+          <div class="stats-grid">
+            <div class="stat-item">
+              <h4>3 Stars</h4>
+              <p>Michelin Dining</p>
+            </div>
+            <div class="stat-item">
+              <h4>14 Suites</h4>
+              <p>Private Plunge Pools</p>
+            </div>
+            <div class="stat-item">
+              <h4>360°</h4>
+              <p>Panoramic Views</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ROOMS & SUITES (ROOM CARDS)
+       ========================================================================== -->
+  <section id="rooms" class="section-padding" style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-subtitle">Private Accommodations</span>
+        <h2 class="section-title">Handcrafted Luxury Suites</h2>
+        <p class="section-description">
+          Each residence at Aurelia is meticulously appointed with hand-knotted Italian silk linens, floor-to-ceiling glass ocean view walls, and private basalt plunge pools.
+        </p>
+      </div>
+
+      <div class="rooms-grid">
+        <!-- Room 1: Presidential Suite -->
+        <article class="room-card" id="room-card-presidential">
+          <div class="room-image-container">
+            <img src="images/room_presidential.png" alt="Royal Imperial Penthouse" loading="lazy">
+            <div class="room-price-badge">$1,850 <span>/ night</span></div>
+          </div>
+          <div class="room-content">
+            <h3 class="room-title">Royal Imperial Penthouse</h3>
+            <p class="room-desc">Our flagship penthouse featuring 360-degree ocean views, floor-to-ceiling panoramic glass, dual rain showers, and a private infinity plunge pool.</p>
+            <div class="room-features">
+              <span class="feature-pill">
+                <svg viewBox="0 0 24 24"><path d="M3 12h18M3 6h18M3 18h18"/></svg> 220 m² / 2,368 sq.ft
+              </span>
+              <span class="feature-pill">
+                <svg viewBox="0 0 24 24"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m0 0v10l8 4"/></svg> Private Butler
+              </span>
+              <span class="feature-pill">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg> Heated Infinity Pool
+              </span>
+            </div>
+            <div class="room-footer">
+              <a href="#booking" class="btn-gold" id="btn-book-presidential">Reserve Penthouse</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Room 2: Royal Ocean Villa -->
+        <article class="room-card" id="room-card-royal">
+          <div class="room-image-container">
+            <img src="images/room_royal.png" alt="Celestial Ocean Villa" loading="lazy">
+            <div class="room-price-badge">$1,200 <span>/ night</span></div>
+          </div>
+          <div class="room-content">
+            <h3 class="room-title">Celestial Ocean Villa</h3>
+            <p class="room-desc">Cliffside sanctuary with teak wood sundeck, private wine cellar stocked by master sommelier, and outdoor stone bathtub under the stars.</p>
+            <div class="room-features">
+              <span class="feature-pill">
+                <svg viewBox="0 0 24 24"><path d="M3 12h18M3 6h18M3 18h18"/></svg> 160 m² / 1,720 sq.ft
+              </span>
+              <span class="feature-pill">
+                <svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg> Private Wine Cellar
+              </span>
+              <span class="feature-pill">
+                <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/></svg> Sunset Deck
+              </span>
+            </div>
+            <div class="room-footer">
+              <a href="#booking" class="btn-gold" id="btn-book-royal">Reserve Villa</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Room 3: Grand Deluxe Suite -->
+        <article class="room-card" id="room-card-deluxe">
+          <div class="room-image-container">
+            <img src="images/hero.png" alt="Grand Deluxe Horizon Suite" loading="lazy">
+            <div class="room-price-badge">$650 <span>/ night</span></div>
+          </div>
+          <div class="room-content">
+            <h3 class="room-title">Grand Deluxe Horizon Suite</h3>
+            <p class="room-desc">An elegant haven featuring warm travertine marble finishes, plush king bedding, automated mood lighting, and private seaside balcony.</p>
+            <div class="room-features">
+              <span class="feature-pill">
+                <svg viewBox="0 0 24 24"><path d="M3 12h18M3 6h18M3 18h18"/></svg> 95 m² / 1,022 sq.ft
+              </span>
+              <span class="feature-pill">
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg> Marble Soaking Tub
+              </span>
+              <span class="feature-pill">
+                <svg viewBox="0 0 24 24"><path d="M12 3v18"/></svg> Sea Balcony
+              </span>
+            </div>
+            <div class="room-footer">
+              <a href="#booking" class="btn-gold" id="btn-book-deluxe">Reserve Suite</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CSS PARALLAX BANNER (background-attachment: fixed;)
+       ========================================================================== -->
+  <section class="parallax-banner-section parallax-banner">
+    <div class="parallax-banner-content">
+      <svg class="quote-icon" viewBox="0 0 24 24">
+        <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/>
+      </svg>
+      <blockquote class="parallax-quote">
+        "Architecture is frozen music, and Aurelia is our magnum opus of quiet grandeur and timeless tranquility."
+      </blockquote>
+      <div class="parallax-author">— Condé Nast Traveler • Gold List Winner 2025</div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       RESTAURANT & FINE DINING SECTION
+       ========================================================================== -->
+  <section id="restaurant" class="section-padding">
+    <div class="container">
+      <div class="restaurant-grid">
+        <div>
+          <span class="section-subtitle">Gastronomic Excellence</span>
+          <h2 class="section-title">L'Étoile Michelin 3-Star Dining</h2>
+          <p class="section-description" style="text-align: left; margin: 0 0 2rem 0;">
+            Helmed by World Master Chef Antoine Laurent, L'Étoile reimagines Mediterranean haute cuisine with rare local black truffles, line-caught wild turbot, and vintage pairings from our 5,000-bottle subterranean vault.
+          </p>
+
+          <div class="menu-card-box">
+            <h3 class="menu-category-title">Chef's Degustation Preview</h3>
+
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <span class="menu-item-name">Ostra Regal & Caviar Imperial</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$145</span>
+              </div>
+              <p class="menu-item-desc">Wild Irish oyster, Oscietra caviar, cucumber blossom gelee, champagne foam.</p>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <span class="menu-item-name">Wagyu A5 Striploin & Truffle</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$210</span>
+              </div>
+              <p class="menu-item-desc">Miyazaki Wagyu, aged black garlic reduction, winter Alba truffle shaved tableside.</p>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-header">
+                <span class="menu-item-name">Golden Soufflé Grand Marnier</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$65</span>
+              </div>
+              <p class="menu-item-desc">24-karat gold leaf flakes, Tahitian vanilla bean gelato, vintage cognac drizzle.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-image-wrapper">
+          <img src="images/restaurant.png" alt="L'Étoile Michelin Fine Dining Restaurant" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       WELLNESS & SPA SECTION
+       ========================================================================== -->
+  <section id="spa" class="section-padding" style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-subtitle">Holistic Sanctuary</span>
+        <h2 class="section-title">AURA Subterranean Thermal Spa</h2>
+        <p class="section-description">
+          Descend into volcanic basalt thermal pools, organic hydrotherapy treatments, and soundscape ritual massages designed to rejuvenate mind and soul.
+        </p>
+      </div>
+
+      <div class="spa-grid">
+        <div class="spa-card" id="spa-card-1">
+          <div class="spa-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+          </div>
+          <h3 class="spa-card-title">Basalt Thermal Hydrotherapy</h3>
+          <div class="spa-duration">90 Minutes • $320</div>
+          <p class="spa-desc">Thermal volcanic stone immersion combined with lavender-infused mineral soak and deep tissue muscle release.</p>
+          <a href="#booking" class="btn-outline" style="width: 100%;" id="btn-spa-1">Book Ritual</a>
+        </div>
+
+        <div class="spa-card" id="spa-card-2">
+          <div class="spa-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3 class="spa-card-title">24K Golden Radiance Facial</h3>
+          <div class="spa-duration">120 Minutes • $450</div>
+          <p class="spa-desc">Cellular rejuvenation utilizing 24-karat gold leaf serum, diamond dust exfoliation, and Tibetan sound bowl vibrations.</p>
+          <a href="#booking" class="btn-outline" style="width: 100%;" id="btn-spa-2">Book Ritual</a>
+        </div>
+
+        <div class="spa-card" id="spa-card-3">
+          <div class="spa-icon">
+            <svg viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/></svg>
+          </div>
+          <h3 class="spa-card-title">Himalayan Salt Float Chamber</h3>
+          <div class="spa-duration">75 Minutes • $280</div>
+          <p class="spa-desc">Zero-gravity sensory deprivation float in high-density pink salt waters, inducing deep theta wave relaxation state.</p>
+          <a href="#booking" class="btn-outline" style="width: 100%;" id="btn-spa-3">Book Ritual</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       GALLERY MASONRY SECTION
+       ========================================================================== -->
+  <section id="gallery" class="section-padding">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-subtitle">Visual Experience</span>
+        <h2 class="section-title">The Aurelia Gallery</h2>
+        <p class="section-description">
+          A visual glimpse into our architectural marvels, candlelit infinity lounges, and private ocean vistas.
+        </p>
+      </div>
+
+      <div class="masonry-grid">
+        <a href="#modal-img-1" class="masonry-item tall" id="gallery-item-1">
+          <img src="images/hero.png" alt="Resort Sunset View" loading="lazy">
+          <div class="masonry-overlay">
+            <span class="masonry-category">Architecture</span>
+            <h4 class="masonry-caption">Sunset Ocean Deck</h4>
+          </div>
+        </a>
+
+        <a href="#modal-img-2" class="masonry-item" id="gallery-item-2">
+          <img src="images/room_presidential.png" alt="Presidential Bedroom" loading="lazy">
+          <div class="masonry-overlay">
+            <span class="masonry-category">Accommodations</span>
+            <h4 class="masonry-caption">Imperial Suite Lounge</h4>
+          </div>
+        </a>
+
+        <a href="#modal-img-3" class="masonry-item wide" id="gallery-item-3">
+          <img src="images/parallax.png" alt="Resort Night View" loading="lazy">
+          <div class="masonry-overlay">
+            <span class="masonry-category">Nightscape</span>
+            <h4 class="masonry-caption">Golden Façade at Dusk</h4>
+          </div>
+        </a>
+
+        <a href="#modal-img-4" class="masonry-item" id="gallery-item-4">
+          <img src="images/restaurant.png" alt="Fine Dining Table" loading="lazy">
+          <div class="masonry-overlay">
+            <span class="masonry-category">Dining</span>
+            <h4 class="masonry-caption">L'Étoile Wine Reserve</h4>
+          </div>
+        </a>
+
+        <a href="#modal-img-5" class="masonry-item tall" id="gallery-item-5">
+          <img src="images/spa.png" alt="Thermal Spa" loading="lazy">
+          <div class="masonry-overlay">
+            <span class="masonry-category">Wellness</span>
+            <h4 class="masonry-caption">Basalt Thermal Baths</h4>
+          </div>
+        </a>
+
+        <a href="#modal-img-6" class="masonry-item" id="gallery-item-6">
+          <img src="images/room_royal.png" alt="Private Plunge Pool" loading="lazy">
+          <div class="masonry-overlay">
+            <span class="masonry-category">Suites</span>
+            <h4 class="masonry-caption">Villa Plunge Deck</h4>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pure CSS Lightbox Modals (:target) -->
+  <div id="modal-img-1" class="lightbox-modal">
+    <div class="lightbox-content">
+      <a href="#gallery" class="lightbox-close">&times;</a>
+      <img src="images/hero.png" alt="Sunset Ocean Deck Expanded">
+    </div>
+  </div>
+
+  <div id="modal-img-2" class="lightbox-modal">
+    <div class="lightbox-content">
+      <a href="#gallery" class="lightbox-close">&times;</a>
+      <img src="images/room_presidential.png" alt="Imperial Suite Expanded">
+    </div>
+  </div>
+
+  <div id="modal-img-3" class="lightbox-modal">
+    <div class="lightbox-content">
+      <a href="#gallery" class="lightbox-close">&times;</a>
+      <img src="images/parallax.png" alt="Nightscape Expanded">
+    </div>
+  </div>
+
+  <div id="modal-img-4" class="lightbox-modal">
+    <div class="lightbox-content">
+      <a href="#gallery" class="lightbox-close">&times;</a>
+      <img src="images/restaurant.png" alt="Fine Dining Expanded">
+    </div>
+  </div>
+
+  <div id="modal-img-5" class="lightbox-modal">
+    <div class="lightbox-content">
+      <a href="#gallery" class="lightbox-close">&times;</a>
+      <img src="images/spa.png" alt="Thermal Spa Expanded">
+    </div>
+  </div>
+
+  <div id="modal-img-6" class="lightbox-modal">
+    <div class="lightbox-content">
+      <a href="#gallery" class="lightbox-close">&times;</a>
+      <img src="images/room_royal.png" alt="Plunge Deck Expanded">
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       BOOKING & RESERVATION SECTION
+       ========================================================================== -->
+  <section id="booking" class="section-padding" style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="booking-section-wrapper">
+        <div class="text-center" style="margin-bottom: 3rem;">
+          <span class="section-subtitle">Bespoke Concierge</span>
+          <h2 class="section-title">Reserve Your Sanctuary</h2>
+          <p class="section-description" style="margin-bottom: 0;">
+            Select your desired suite dates and personalized luxury services. Our lead concierge will contact you within 2 hours to confirm your tailored itinerary.
+          </p>
+        </div>
+
+        <form action="#home" method="get">
+          <div class="booking-form-grid">
+            <div>
+              <div class="form-group">
+                <label for="book-full-name">Full Name</label>
+                <input type="text" id="book-full-name" class="form-control" placeholder="Lord / Lady / Dr. / Mr. Alexander Wright" required>
+              </div>
+
+              <div class="form-group">
+                <label for="book-email">Private Email</label>
+                <input type="email" id="book-email" class="form-control" placeholder="alexander@domain.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="book-phone">Telephone / WhatsApp</label>
+                <input type="tel" id="book-phone" class="form-control" placeholder="+1 (555) 019-2834" required>
+              </div>
+
+              <div class="form-group">
+                <label for="book-suite-select">Select Suite Tier</label>
+                <select id="book-suite-select" class="form-control">
+                  <option value="presidential">Royal Imperial Penthouse ($1,850/night)</option>
+                  <option value="royal">Celestial Ocean Villa ($1,200/night)</option>
+                  <option value="deluxe">Grand Deluxe Horizon Suite ($650/night)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div class="form-group">
+                  <label for="book-arrival">Arrival Date</label>
+                  <input type="date" id="book-arrival" class="form-control" required value="2026-08-15">
+                </div>
+                <div class="form-group">
+                  <label for="book-departure">Departure Date</label>
+                  <input type="date" id="book-departure" class="form-control" required value="2026-08-20">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Tailored Luxury Add-Ons</label>
+                <div class="checkbox-group">
+                  <label class="custom-checkbox">
+                    <input type="checkbox" checked> Private Helicopter Transfer
+                  </label>
+                  <label class="custom-checkbox">
+                    <input type="checkbox" checked> Dom Pérignon on Arrival
+                  </label>
+                  <label class="custom-checkbox">
+                    <input type="checkbox"> Dedicated 24/7 Butler
+                  </label>
+                  <label class="custom-checkbox">
+                    <input type="checkbox"> In-Villa Chef Tasting
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="book-special-req">Special Requirements / Preferences</label>
+                <textarea id="book-special-req" class="form-control" placeholder="Dietary restrictions, pillow menu preferences, yacht reservation times..."></textarea>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center" style="margin-top: 2rem;">
+            <button type="submit" class="btn-gold" style="min-width: 280px; padding: 1.1rem 3rem;" id="btn-submit-booking">Confirm Reservation Request</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CONTACT & LOCATION SECTION
+       ========================================================================== -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info-box">
+          <div>
+            <span class="section-subtitle">Direct Concierge</span>
+            <h2 class="section-title">We Are At Your Service</h2>
+            <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 2rem;">
+              Whether planning an anniversary, private event, or wellness escape, our private desk remains available 24 hours a day.
+            </p>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="info-text">
+              <h5>Sanctuary Location</h5>
+              <p>Via Panoramica 108, 84011 Amalfi Coast, SA, Italy</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="info-text">
+              <h5>Direct Reservations</h5>
+              <p>+39 089 923 8800 • Concierge: Ext. 001</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="info-text">
+              <h5>Inquiries & VIP Desk</h5>
+              <p>concierge@aureliasanctuary.com</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-placeholder">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12098.804603957242!2d14.6000!3d40.6333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x133b97b0a8800001%3A0x6b77265a7d65b10!2sAmalfi%2C%20SA%2C%20Italy!5e0!3m2!1sen!2sus!4v1650000000000!5m2!1sen!2sus" 
+            allowfullscreen="" 
+            loading="lazy" 
+            title="Aurelia Sanctuary Location Map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       LUXURY FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+            </svg>
+            <div>
+              <span class="brand-text">AURELIA</span>
+              <span class="brand-sub">GRAND SANCTUARY</span>
+            </div>
+          </a>
+          <p>The definitive 5-star private peninsula sanctuary on the Amalfi Coast. Where quiet luxury and Mediterranean heritage converge.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#sanctuary">Sanctuary Story</a></li>
+            <li><a href="#rooms">Suites & Villas</a></li>
+            <li><a href="#restaurant">L'Étoile Dining</a></li>
+            <li><a href="#spa">AURA Thermal Spa</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Experiences</h4>
+          <ul class="footer-links">
+            <li><a href="#booking">Yacht Charters</a></li>
+            <li><a href="#booking">Helicopter Transfers</a></li>
+            <li><a href="#booking">Private Wine Tasting</a></li>
+            <li><a href="#booking">Wedding Sanctuary</a></li>
+            <li><a href="#contact">VIP Concierge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">The Aurelia Gazette</h4>
+          <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 1rem;">Receive exclusive seasonal invitations and sommelier reserves.</p>
+          <form class="newsletter-form" action="#home">
+            <input type="email" placeholder="Enter your private email" required>
+            <button type="submit" class="btn-gold" style="width: 100%; padding: 0.75rem 1rem;">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Aurelia Grand Resort & Sanctuary. All Rights Reserved. Pure HTML5 & CSS3 Handcrafted Architecture.</div>
+        <div class="social-links">
+          <a href="#" class="social-link" title="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-link" title="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-link" title="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
